@@ -20,10 +20,10 @@
   </p>
 
   <p>
-    <a href="https://www.linkedin.com/in/TWOJ-LINK-LINKEDIN">
+    <a href="https://www.linkedin.com/in/kacper-laczynski">
       <img src="https://img.shields.io/badge/LinkedIn-0f172a?style=flat-square&logo=linkedin&logoColor=38bdf8" alt="LinkedIn" />
     </a>
-    <a href="mailto:TWOJ_EMAIL@example.com">
+    <a href="mailto:laczynski2000@gmail.com">
       <img src="https://img.shields.io/badge/Email-0f172a?style=flat-square&logo=gmail&logoColor=38bdf8" alt="Email" />
     </a>
   </p>
