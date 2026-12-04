@@ -18,7 +18,7 @@
     <img src="https://img.shields.io/badge/LaTeX-1e293b?style=flat-square&logo=latex&logoColor=38bdf8" alt="LaTeX" />
     <img src="https://img.shields.io/badge/Excel-1e293b?style=flat-square&logoColor=38bdf8" alt="Excel" />
   </p>
-
+  
   <p>
     <a href="https://www.linkedin.com/in/kacper-laczynski">
       <img src="https://img.shields.io/badge/LinkedIn-0f172a?style=flat-square&logo=linkedin&logoColor=38bdf8" alt="LinkedIn" />
@@ -27,6 +27,7 @@
       <img src="https://img.shields.io/badge/Email-0f172a?style=flat-square&logo=gmail&logoColor=38bdf8" alt="Email" />
     </a>
   </p>
+  
 </div>
 
 ---
