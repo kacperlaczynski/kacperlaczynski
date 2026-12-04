@@ -1,0 +1,66 @@
+<svg viewBox="0 0 850 200" width="850" height="200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#1e293b" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#818cf8" />
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#334155" stroke-width="0.6" opacity="0.45" />
+    </pattern>
+  </defs>
+
+  <style>
+    .name {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 36px;
+      font-weight: 700;
+      fill: #f8fafc;
+      letter-spacing: -0.5px;
+    }
+    .role {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 15px;
+      font-weight: 400;
+      fill: #cbd5e1;
+      letter-spacing: 0.2px;
+    }
+    .tag {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 12px;
+      fill: #38bdf8;
+      letter-spacing: 0.5px;
+    }
+    .stack {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 12px;
+      fill: #94a3b8;
+      letter-spacing: 0.4px;
+    }
+    .pulse {
+      animation: fade 3s ease-in-out infinite;
+    }
+    @keyframes fade {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+  </style>
+
+  
+  <rect width="850" height="200" rx="14" fill="url(#bg)" />
+  <rect width="850" height="200" rx="14" fill="url(#grid)" />
+  <rect x="0.5" y="0.5" width="849" height="199" rx="14" fill="none" stroke="#334155" stroke-width="1" />
+
+  
+  <rect x="44" y="38" width="4" height="124" rx="2" fill="url(#accent)" />
+
+  
+  <circle cx="72" cy="50" r="4" fill="#38bdf8" class="pulse" />
+  <text x="86" y="54" class="tag">PRICING INTERN @ ERGO HESTIA</text>
+  <text x="68" y="98" class="name">Kacper Łączyński</text>
+  <text x="68" y="130" class="role">Financial Mathematics · Predictive Modeling · Risk &amp; Derivatives</text>
+  <text x="68" y="156" class="stack">Data Analysis  |  R · Python · SAS · SQL</text>
+</svg>
