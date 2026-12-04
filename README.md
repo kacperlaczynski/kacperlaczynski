@@ -20,11 +20,9 @@
   </p>
   
   <p>
-    <a href="https://www.linkedin.com/in/kacper-laczynski">
-      <img src="https://img.shields.io/badge/LinkedIn-0f172a?style=flat-square&logo=linkedin&logoColor=38bdf8" alt="LinkedIn" />
-    </a>
-    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=laczynski2000@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Email-0f172a?style=flat-square&logo=gmail&logoColor=38bdf8" alt="Email" />
-    </a>
+    <a href="https://www.linkedin.com/in/kacper-laczynski" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Zobacz%20profil-0284c7?style=for-the-badge&logo=linkedin&logoColor=38bdf8&labelColor=0f172a" height="36" alt="LinkedIn" /></a>
+    &nbsp;&nbsp;
+    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=laczynski2000@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Email-Napisz%20do%20mnie-0284c7?style=for-the-badge&logo=gmail&logoColor=38bdf8&labelColor=0f172a" height="36" alt="Email" /></a>
   </p>
   
 </div>
